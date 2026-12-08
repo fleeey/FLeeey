@@ -1,0 +1,24 @@
+{
+"schemaVersion": 1,
+"id": "fleeey",
+"version": "${version}",
+"name": "Fleeey MineBlaze",
+"description": "Быстрые взаимодействия, автопаркур, автопримеры и ИИ-модератор для Выживания MineBlaze",
+"authors": [
+"Fleeey"
+],
+"contact": {},
+"license": "MIT",
+"environment": "client",
+"entrypoints": {
+"client": [
+"com.example.fleeey.Fleeey"
+]
+},
+"depends": {
+"fabricloader": ">=0.16.0",
+"minecraft": "1.21.11",
+"java": ">=21",
+"fabric-api": "*"
+}
+}
